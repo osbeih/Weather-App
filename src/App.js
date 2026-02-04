@@ -28,13 +28,13 @@ function App() {
     setDateAndTime(moment().format("MMMM Do YYYY"));
     axios
       .get(
-        "https://api.openweathermap.org/data/2.5/weather?lat=31.7769&lon=35.2224&appid=59fa4be067db91204a88ae4f73be8052",
+        "https://api.openweathermap.org/data/2.5/weather?lat=31.7769&lon=35.2224&appid=<Enter (API-KEY)>",
 
         {
           cancelToken: new axios.CancelToken((c) => {
             cancelAxios = c;
           }),
-        }
+        },
       )
       .then(function (response) {
         // handle success
